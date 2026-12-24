@@ -1,6 +1,6 @@
 # SimpleTimeService
 
-- 版本：`1.0.20261116`
+- 版本：`1.0.20261224`
 - 源码：https://github.com/FasterEdge/SimpleTimeService
 - 默认端口：8080
 

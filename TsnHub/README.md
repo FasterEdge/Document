@@ -1,6 +1,6 @@
 # TsnHub
 
-- 项目版本：`1.0.20261123`
+- 项目版本：`1.0.20261224`
 - 源码：https://github.com/FasterEdge/TsnHub
 - 语言：C++17、CMake、CLI11、open62541
 
@@ -17,7 +17,7 @@
 - Scheduler、Portable PubSub、UDP loopback、SimulatorNode、Priority Map 等 CTest；
 - Publisher → TsnHub → Subscriber 的 Docker 原生 PubSub 集成环境。
 
-Portable 模式可在 Linux、macOS 和 Windows 构建；原生 open62541 PubSub 模式以 Linux/Docker 为目标。构建时需要 CMake 3.23+、Conan 2.x、CLI11 2.6 和 open62541 1.5。
+Portable 模式可在 Linux、macOS 和 Windows 构建；原生 open62541 PubSub 模式以 Linux/Docker 为目标。构建时需要 CMake 3.23+、Conan 2.x、CLI11 2.7.2 和 open62541 1.5（Conan Center 1.5.8，Docker 源码构建 1.5.11）。
 
 ## 文档
 

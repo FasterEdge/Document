@@ -5,8 +5,8 @@
 - C++17
 - CMake 3.23+
 - Conan 2.x
-- CLI11 2.6
-- open62541 1.5
+- CLI11 2.7.2
+- open62541 1.5（Conan Center 1.5.8，Docker 源码构建 1.5.11）
 
 ## Portable 模式构建
 

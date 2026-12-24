@@ -9,7 +9,7 @@
 
 ## BaseData
 
-`info` 返回 FasterEdge 当前版本 `1.0.20261124` 和框架描述。
+`info` 返回 FasterEdge 当前版本 `1.0.20261224` 和框架描述。
 
 ## NetMapData
 
